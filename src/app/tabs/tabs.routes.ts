@@ -11,10 +11,10 @@ export const routes: Routes = [
         loadComponent: () =>
           import('../profile/profile.page').then(m => m.profilePage),
       },
-      {
+     {
         path: 'screening',
         loadComponent: () =>
-          import('../screening/screening.page').then(m => m.screeningPage),
+          import('../screening/screening.page').then(m => m.ScreeningPage),
       },
       {
         path: 'results',

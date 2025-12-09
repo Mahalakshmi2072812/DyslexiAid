@@ -26,4 +26,9 @@ export const routes: Routes = [
     loadChildren: () =>
       import('./tabs/tabs.routes').then(m => m.routes),
   },
+  {
+  path: 'screening-form',
+  loadComponent: () =>
+    import('./pages/screening-form/screening-form.page').then(m => m.ScreeningFormPage)
+},
 ];

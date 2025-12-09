@@ -1,0 +1,33 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Screening Form</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <form (ngSubmit)="submitForm()">
+
+    <div *ngFor="let question of questions; let i = index">
+      <ion-item>
+        <ion-label>{{ i + 1 }}. {{ question }}</ion-label>
+      </ion-item>
+
+      <ion-radio-group [(ngModel)]="answers[question]" name="q{{i}}">
+        <ion-item>
+          <ion-label>Yes</ion-label>
+          <ion-radio slot="start" value="Yes"></ion-radio>
+        </ion-item>
+        <ion-item>
+          <ion-label>No</ion-label>
+          <ion-radio slot="start" value="No"></ion-radio>
+        </ion-item>
+      </ion-radio-group>
+
+      <hr>
+    </div>
+
+    <ion-button expand="block" type="submit" color="primary">
+      Submit
+    </ion-button>
+  </form>
+</ion-content>
